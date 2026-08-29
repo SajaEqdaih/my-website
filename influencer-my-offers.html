@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تعاوناتي | مَدى عُمان</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-role="influencer">
+<header class="top">
+  <div class="container topin">
+    <a class="brand" href="index.html"><span class="mark">م</span><span><strong>مَدى</strong><small>MADA OMAN</small></span></a>
+    <nav class="nav"><a href="index.html">الرئيسية</a><a href="influencer-my-offers.html">تعاوناتي</a><a href="saved-offers.html">المحفوظة</a><a href="influencer-profile.html">حسابي</a></nav>
+    <a class="btn primary" href="login.html">الحساب</a>
+  </div>
+</header>
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">MY OFFERS</span><h1>تعاوناتي</h1><p>كل طلبات التعاون الخاصة بك وحالتها ومواعيدها في مكان واحد.</p></div>
+      <a class="btn light" href="index.html#discover">العودة للرئيسية</a>
+    </div>
+    <div class="panel offers-toolbar">
+      <div class="filter-chips">
+        <button class="filter-chip active" data-offer-filter="all">الكل <span>4</span></button>
+        <button class="filter-chip" data-offer-filter="pending">قيد المراجعة <span>1</span></button>
+        <button class="filter-chip" data-offer-filter="accepted">مقبول <span>2</span></button>
+        <button class="filter-chip" data-offer-filter="completed">مكتمل <span>1</span></button>
+      </div>
+      <select class="compact-select" id="myOffersSort"><option>الأحدث أولًا</option><option>الأقرب موعدًا</option><option>حسب الحالة</option></select>
+    </div>
+
+    <div class="my-offers-grid" id="myOffersGrid">
+      <article class="my-offer-card" data-status="pending">
+        <div class="my-offer-accent pending"></div>
+        <div class="my-offer-main">
+          <div class="my-offer-header"><div><span class="badge orange">قيد المراجعة</span><h3>تجربة عشاء خاصة لشخصين</h3><p>Luna Restaurant</p></div><span class="offer-code">#OFF-1042</span></div>
+          <div class="my-offer-info"><span>📍 القرم، بوشر، مسقط</span><span>📅 22 أغسطس 2026</span><span>⏰ 8:00 مساءً</span><span>⌛ آخر تحديث: اليوم</span></div>
+          <div class="deliverable-summary"><strong>المطلوب:</strong><span>2 ستوري</span><span>ريل واحد</span><span>ريفيو مختصر</span></div>
+          <div class="status-progress">
+            <div class="status-step done"><b>✓</b><span>تم التقديم</span></div><div class="status-line done"></div>
+            <div class="status-step current"><b>2</b><span>المراجعة</span></div><div class="status-line"></div>
+            <div class="status-step"><b>3</b><span>التنفيذ</span></div><div class="status-line"></div>
+            <div class="status-step"><b>4</b><span>التسليم</span></div>
+          </div>
+          <div class="my-offer-actions"><a class="btn light" href="influencer-offer.html?id=1">عرض التفاصيل</a><button class="btn light" data-proof="1">رفع إثبات لاحقًا</button></div>
+        </div>
+      </article>
+
+      <article class="my-offer-card" data-status="accepted">
+        <div class="my-offer-accent accepted"></div>
+        <div class="my-offer-main">
+          <div class="my-offer-header"><div><span class="badge green">مقبول</span><h3>دعوة لحضور الافتتاح الخاص</h3><p>The District</p></div><span class="offer-code">#OFF-1048</span></div>
+          <div class="my-offer-info"><span>📍 واجهة مطرح، مسقط</span><span>📅 28 أغسطس 2026</span><span>⏰ 7:00 مساءً</span><span>👥 ضيف واحد مسموح</span></div>
+          <div class="deliverable-summary"><strong>المطلوب:</strong><span>3 ستوري</span><span>ريل واحد</span><span>تغطية الافتتاح</span></div>
+          <div class="acceptance-note">تم قبولك. سيظهر الموقع الدقيق وتعليمات الحضور هنا قبل الموعد.</div>
+          <div class="my-offer-actions"><a class="btn primary" href="influencer-offer.html?id=3">تفاصيل الموعد</a><button class="btn light" data-proof="3">رفع إثبات التسليم</button></div>
+        </div>
+      </article>
+
+      <article class="my-offer-card" data-status="accepted">
+        <div class="my-offer-accent accepted"></div>
+        <div class="my-offer-main">
+          <div class="my-offer-header"><div><span class="badge green">مقبول</span><h3>إقامة وتجربة فطور نهاية الأسبوع</h3><p>Sea View Resort</p></div><span class="offer-code">#OFF-1055</span></div>
+          <div class="my-offer-info"><span>📍 الحافة، صلالة، ظفار</span><span>📅 04 سبتمبر 2026</span><span>🏨 إقامة ليلة + فطور</span></div>
+          <div class="deliverable-summary"><strong>المطلوب:</strong><span>ريل</span><span>4 ستوري</span><span>6 صور</span></div>
+          <div class="my-offer-actions"><a class="btn primary" href="influencer-offer.html?id=4">عرض التفاصيل</a><button class="btn light" data-proof="4">رفع إثبات التسليم</button></div>
+        </div>
+      </article>
+
+      <article class="my-offer-card" data-status="completed">
+        <div class="my-offer-accent completed"></div>
+        <div class="my-offer-main">
+          <div class="my-offer-header"><div><span class="badge violet">مكتمل</span><h3>جولة قهوة مختصة وورشة تحضير</h3><p>Roast Lab</p></div><span class="offer-code">#OFF-0981</span></div>
+          <div class="my-offer-info"><span>📍 صحار، شمال الباطنة</span><span>✓ تم اعتماد التسليم</span><span>★ تقييم التعاون 4.9/5</span></div>
+          <div class="completion-note">اكتمل التعاون بنجاح وتم اعتماد المحتوى من صاحب العمل.</div>
+          <div class="my-offer-actions"><button class="btn light" onclick="toast('سيتم فتح صفحة تقييم التعاون في النسخة الإنتاجية')">تقييم التجربة</button></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="panel empty-offers-state hidden" id="myOffersEmpty"><div class="empty-icon">◎</div><h3>لا توجد عروض بهذه الحالة</h3><p>جرّب اختيار حالة أخرى من الفلاتر أعلاه.</p></div>
+  </div>
+</section>
+<nav class="mobile"><a href="index.html"><b>⌂</b><span>الرئيسية</span></a><a href="influencer-my-offers.html" class="active"><b>▣</b><span>تعاوناتي</span></a><a href="saved-offers.html"><b>♡</b><span>المحفوظة</span></a><a href="influencer-profile.html"><b>◉</b><span>حسابي</span></a></nav>
+<script src="assets/js/app.js"></script>
+</body></html>
